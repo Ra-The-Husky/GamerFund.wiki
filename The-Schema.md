@@ -1,3 +1,3 @@
-GamerFund DB Schema -prototype-
+GamerFund DB Schema
 
-![GamerFund](https://github.com/Ra-The-Husky/GamerFund/assets/126798176/5e615a15-f6f9-47eb-842d-493d305b8744)
+![GamerFund](https://github.com/Ra-The-Husky/GamerFund/assets/126798176/de6cd5f6-9367-4bed-a32f-979e41ccd6a1)
