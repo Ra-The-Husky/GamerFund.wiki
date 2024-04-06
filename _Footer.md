@@ -1,1 +1,1 @@
-Something something darkside
+Official GamerFund Wiki
